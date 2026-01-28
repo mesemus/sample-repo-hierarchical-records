@@ -65,3 +65,13 @@ Note: Context variables available:
   </h1>
 </section>
 {%- endblock record_title -%}
+
+
+  {%- block additional_record_details %}
+    {{ super() }}
+    <section id="record-experiments" aria-label="{{ _('Experiments') }}">
+  <h1 id="record-title" class="wrap-overflowing-text">Experiments</h1>
+  Table of experiments will go here. For now, access the experiments
+  on <a href="/experiments/?q=metadata.project.id:{{value(d.id)}}">their separate page</a>.
+</section>
+  {%- endblock additional_record_details %}

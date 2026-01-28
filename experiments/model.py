@@ -45,5 +45,8 @@ experiments_model = model(
             serializer=DataCiteJSONSerializer(),
         ),
     ],
-    configuration={"ui_blueprint_name": "experiments_ui"},
+    configuration={
+        "ui_blueprint_name": "experiments_ui",
+        "records_alias_enabled": False,
+    },
 )
