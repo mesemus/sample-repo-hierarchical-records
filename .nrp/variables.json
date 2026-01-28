@@ -1,0 +1,11 @@
+{
+  "variables": {
+    "project": [
+      "https://127.0.0.1:5000/api/projects/r8whc-aen06/draft"
+    ],
+    "experiment": [
+      "https://127.0.0.1:5000/api/experiments/2kgyw-6a911/draft"
+    ]
+  },
+  "_config_file_path": "/Users/m/tmp/temporary_repositories/myrepo/.nrp/variables.json"
+}

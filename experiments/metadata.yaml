@@ -1,0 +1,14 @@
+# Definition of metadata for experiments. Please do not add ccmm model here,
+# add the ccmm_preset instead.
+Metadata:
+  properties:
+    title:
+      type: fulltext+keyword
+    project:
+      type: pid-relation
+      keys: ["id", "metadata.title"]
+      record_cls: "runtime_models_projects:Draft"
+      pid_field: "projects.pid_field.ProjectPIDField"
+      label:
+        en: Project
+        cs: Projekt

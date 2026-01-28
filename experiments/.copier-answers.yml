@@ -1,0 +1,8 @@
+# Changes here will be overwritten by Copier
+_commit: 21e842e
+_src_path: https://github.com/oarepo/nrp-model-copier
+base_model: rdm_minimal
+model_description: 'Model describing experiment
+
+    '
+model_human_name: Experiments
